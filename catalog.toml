@@ -522,7 +522,7 @@ id = "devproject"
 name = "DevProject"
 summary = "Your software projects: the repository, its tasks, and its secrets as a table of names by environment, written as .env files on every machine."
 repo = "https://github.com/Cloudmorrow/quill-devproject"
-ref = "v2.0.0"
+ref = "v2.1.0"
 category = "developer"
 publisher = "Cloudmorrow"
 # Offered by the installer and the setup page.
