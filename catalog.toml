@@ -520,7 +520,7 @@ standard = true
 [[quills]]
 id = "devproject"
 name = "DevProject"
-summary = "Your software projects: the repository, notes, a board, and the .env secrets on every machine."
+summary = "Your software projects: the repository, its tasks, and its secrets as a table of names by environment, written as .env files on every machine."
 repo = "https://github.com/Cloudmorrow/quill-devproject"
 ref = "v1.1.1"
 category = "developer"
