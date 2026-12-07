@@ -404,6 +404,17 @@ standard = true
 foundation = true
 
 [[quills]]
+id = "contacts"
+name = "Contacts"
+summary = "Address books: one the whole server shares, your own, and books for a team, with every way to reach a person, birthdays coming up, vCard import, and your contacts offered in Mail's To box."
+repo = "https://github.com/Cloudmorrow/quill-contacts"
+ref = "v1.0.0"
+category = "personal"
+publisher = "Cloudmorrow"
+# Offered by the installer and the setup page.
+standard = true
+
+[[quills]]
 id = "tasks"
 name = "Tasks"
 summary = "Boards with three lanes: To Do, Doing, Done."
